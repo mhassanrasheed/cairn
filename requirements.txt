@@ -1,0 +1,4 @@
+python-dotenv>=1.0.0
+
+# Optional: only used by scripts/fetch_macro.py if installed (DXY via OpenBB)
+# openbb

@@ -1,0 +1,35 @@
+# ── Secrets ──────────────────────────────────────────────
+.env
+.env.*
+!env.example
+
+# ── Personal portfolio data: private, never commit ──────
+# (only *.example.json templates are tracked; real data stays local)
+/data/*
+!/data/*.example.json
+reports/
+docs/active_trades.md
+docs/goals.md
+docs/wick_watchlist.md
+docs/forward_calendar.md
+
+# ── Local tooling and scratch files ─────────────────────
+.claude/settings.local.json
+.claude/commands/
+CLAUDE.local.md
+PLAN_*.md
+.tpl_work.txt
+Claude outputs/
+.worktrees/
+*.bak
+*.log
+
+# ── Python / caches / environments ──────────────────────
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# ── OS ──────────────────────────────────────────────────
+.DS_Store
